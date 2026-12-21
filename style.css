@@ -1,0 +1,129 @@
+/* Change these colors to restyle the whole site. */
+:root {
+  --background: #101112;
+  --text: #ececea;
+  --muted: #9b9c9b;
+  --line: #2a2c2d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+  background: var(--background);
+  color: var(--text);
+  font: 1.0625rem/1.65 "Instrument Sans", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, p { margin: 0; }
+p + p { margin-top: 1.1rem; }
+
+a { color: inherit; text-decoration-color: #6d6f6e; text-decoration-thickness: 1px; text-underline-offset: 0.3em; }
+a:hover { text-decoration-color: currentColor; }
+a:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+
+/* Name and tabs */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
+  padding: 2rem 0;
+}
+header a { text-decoration: none; }
+.name { font-size: 1.0625rem; font-weight: 600; }
+nav { display: flex; gap: 1.75rem; }
+nav a { padding: 0.25rem 0; border-bottom: 1px solid transparent; color: var(--muted); }
+nav a:hover { color: var(--text); }
+nav a[aria-current] { border-color: var(--text); color: var(--text); }
+
+main { padding: 4rem 0 5rem; }
+main > h1 { margin-bottom: 2rem; font-size: 2rem; font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; }
+
+/* About */
+.about { display: grid; grid-template-columns: 20rem 1fr; gap: 3.5rem; align-items: start; }
+.about img { display: block; width: 100%; height: auto; margin-top: 0.4rem; }
+
+/* Each photo's --shape is its width divided by its height, so rows line up */
+.photos { display: flex; gap: 1.5rem; margin-top: 4rem; }
+.photos figure { flex: var(--shape); }
+
+figure { margin: 0; }
+figure img, article img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.875rem; line-height: 1.45; }
+
+/* Research */
+.with-image { display: grid; grid-template-columns: 1fr 18rem; gap: 1.5rem 3rem; align-items: start; }
+article { padding: 2rem 0; border-top: 1px solid var(--line); }
+article > * { max-width: 42rem; }
+h2 { font-size: 1.25rem; font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.meta { margin: 0.4rem 0 1rem; color: var(--muted); font-size: 0.9375rem; line-height: 1.55; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+
+/* Photo carousels */
+.text { max-width: 42rem; }
+.second { margin: 4rem 0 0; }
+.carousel { position: relative; margin-top: 1.5rem; }
+.strip {
+  --height: 18rem;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.strip::-webkit-scrollbar { display: none; }
+.strip:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+.strip figure { flex: none; width: min(calc(var(--height) * var(--shape)), 100%); scroll-snap-align: start; }
+.strip img { height: var(--height); object-fit: cover; }
+.carousel button {
+  position: absolute;
+  top: 7.5rem; /* halfway down the photos */
+  left: 0.75rem;
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  background: var(--background);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+.carousel button:last-child { right: 0.75rem; left: auto; }
+.carousel button:hover { background: var(--line); }
+.carousel button:disabled { visibility: hidden; }
+.carousel button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .strip { scroll-behavior: smooth; } }
+
+/* CV */
+.viewer { display: block; width: 100%; height: 85vh; margin-top: 1.5rem; }
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+  padding: 1.5rem 0 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.motto { margin-left: auto; font-style: italic; }
+
+/* Phones */
+@media (max-width: 48rem) {
+  body { padding: 0 1.25rem; }
+  header { padding: 1.25rem 0; }
+  main { padding: 1.5rem 0 3.5rem; }
+  .about { grid-template-columns: 1fr; gap: 2rem; }
+  .about img { max-width: 22rem; }
+  nav { gap: 1.4rem; }
+  .photos { flex-direction: column; gap: 2rem; margin-top: 3rem; }
+  .with-image { grid-template-columns: 1fr; }
+  .motto { width: 100%; margin: 0.75rem 0 0; }
+  .viewer { display: none; } /* phones open the PDF from the link instead */
+}

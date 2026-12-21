@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Personal | AJ Juarez</title>
+  <meta name="description" content="AJ Juarez outside of academia: hobbies, travel and night sky photos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+  <header>
+    <a class="name" href="index.html">AJ Juarez</a>
+    <nav aria-label="Pages">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="cv.html">CV</a>
+      <a href="personal.html" aria-current="page">Personal</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Personal</h1>
+    <p class="text">
+      Outside of academia, I love playing guitar, strength training, running,
+      reading, writing, and traveling! A Southern California native, one of my
+      favorite places is the beach. Below are some highlights from recent
+      travels.
+    </p>
+    <div class="carousel">
+      <div class="strip" id="travel" role="region" aria-label="Travel photos" tabindex="0">
+        <figure style="--shape: 0.750">
+          <img src="images/big-sur.jpg" width="750" height="1000" alt="A waterfall dropping onto a cove beside turquoise water">
+          <figcaption>Big Sur, CA</figcaption>
+        </figure>
+        <figure style="--shape: 1.333">
+          <img src="images/bryce-canyon.jpg" width="1333" height="1000" alt="Orange rock spires stretching to the horizon">
+          <figcaption>Bryce Canyon, UT</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img src="images/lima.jpg" width="750" height="1000" alt="Green cliffs dropping to the ocean">
+          <figcaption>Lima, Peru</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img src="images/vancouver.jpg" width="750" height="1000" alt="A gull flying over docks and downtown high-rises">
+          <figcaption>Vancouver, Canada</figcaption>
+        </figure>
+        <figure style="--shape: 1.333">
+          <img loading="lazy" src="images/buena-vista.jpg" width="1333" height="1000" alt="Pink clouds at dusk above a mountain range">
+          <figcaption>Buena Vista, CO</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img loading="lazy" src="images/san-francisco.jpg" width="750" height="1000" alt="A steep street with the bay and bridge in the distance">
+          <figcaption>San Francisco, CA</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img loading="lazy" src="images/golden.jpg" width="750" height="1000" alt="A small A-frame cabin in tall grass">
+          <figcaption>Golden, CO</figcaption>
+        </figure>
+        <figure style="--shape: 1.333">
+          <img loading="lazy" src="images/yosemite-valley.jpg" width="1333" height="1000" alt="Granite cliffs above a forested valley under clouds">
+          <figcaption>Yosemite Valley, CA</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img loading="lazy" src="images/st-louis.jpg" width="750" height="1000" alt="The Gateway Arch above a green lawn">
+          <figcaption>St. Louis, MO</figcaption>
+        </figure>
+      </div>
+      <button type="button" data-step="-1" aria-controls="travel" aria-label="Previous photo" hidden>&larr;</button>
+      <button type="button" data-step="1" aria-controls="travel" aria-label="Next photo" hidden>&rarr;</button>
+    </div>
+  </main>
+
+  <footer>
+    <a href="mailto:ajuarez13@berkeley.edu">ajuarez13@berkeley.edu</a>
+    <a href="https://www.linkedin.com/in/ajjuarez/">LinkedIn</a>
+    <span class="motto" lang="la">Per aspera ad astra</span>
+  </footer>
+
+  <script src="carousel.js?v=2"></script>
+
+</body>
+</html>

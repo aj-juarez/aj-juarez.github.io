@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AJ Juarez</title>
+  <meta name="description" content="AJ Juarez, astrophysics student at UC Berkeley.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+  <header>
+    <h1 class="name">AJ Juarez</h1>
+    <nav aria-label="Pages">
+      <a href="index.html" aria-current="page">About</a>
+      <a href="research.html">Research</a>
+      <a href="cv.html">CV</a>
+      <a href="personal.html">Personal</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="about">
+      <img src="images/portrait.jpg" width="900" height="900" alt="AJ Juarez at Green Bank Observatory, with the Green Bank Telescope in the background">
+      <div>
+        <p>
+          I'm an astrophysics student at UC Berkeley, with a minor in science
+          and math education through CalTeach.
+        </p>
+        <p>
+          At the Space Sciences Laboratory (SSL), I study the spectrum of STEVE
+          (Strong Thermal Emission Velocity Enhancement), a narrow, mauve,
+          aurora-like form in the night sky. Before that, I worked at the Green
+          Bank Observatory/National Radio Astronomy Observatory, where I
+          reduced Green Bank Telescope observations to look for hydrogen radio
+          recombination lines in the starburst galaxy M82. My first research
+          experience was also at SSL, studying a related phenomenon called
+          enhanced aurora. Across all of it, what I enjoy most is the process of
+          learning and discovering.
+        </p>
+        <p>
+          I also teach and am extremely passionate about science outreach and
+          equity in STEM. I've taught middle school math and high school physics
+          and led planetarium presentations for over 2 years at the Orange Coast
+          College Planetarium. On campus, I'm the transfer representative for
+          Hispanic Engineers and Scientists (HES) and an observing guide for the
+          Undergraduate Astronomy Society.
+        </p>
+      </div>
+    </div>
+
+    <div class="photos">
+        <figure style="--shape: 1.501">
+          <img src="images/green-bank-students.jpg" width="1400" height="933" alt="AJ and seven other students in matching Green Bank sweatshirts, with the telescope behind them">
+          <figcaption>Green Bank Observatory summer students, 2025</figcaption>
+        </figure>
+        <figure style="--shape: 1.385">
+          <img src="images/hes.jpg" width="1179" height="851" alt="AJ with two other members behind a Hispanic Engineers and Scientists table">
+          <figcaption>With Hispanic Engineers and Scientists, 2026</figcaption>
+        </figure>
+    </div>
+
+    <h2 class="second">Night sky</h2>
+    <div class="carousel">
+      <div class="strip" id="sky" role="region" aria-label="Night sky photos" tabindex="0">
+        <figure style="--shape: 0.750">
+          <img src="images/green-bank-telescope.jpg" width="900" height="1200" alt="The Green Bank Telescope at night, lit red by its warning lights">
+          <figcaption>The Green Bank Telescope at night</figcaption>
+        </figure>
+        <figure style="--shape: 1.185">
+          <img src="images/orion-nebula.jpg" width="1179" height="995" alt="A blue and purple nebula among stars">
+          <figcaption>Orion Nebula</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img src="images/milky-way-1.jpg" width="750" height="1000" alt="The Milky Way rising over dark trees">
+          <figcaption>Milky Way over Green Bank, WV</figcaption>
+        </figure>
+        <figure style="--shape: 0.750">
+          <img loading="lazy" src="images/berkeley-campanile.jpg" width="750" height="1000" alt="The Campanile bell tower lit up at night beside a telescope dome">
+          <figcaption>The Campanile and a telescope dome at UC Berkeley</figcaption>
+        </figure>
+      </div>
+      <button type="button" data-step="-1" aria-controls="sky" aria-label="Previous photo" hidden>&larr;</button>
+      <button type="button" data-step="1" aria-controls="sky" aria-label="Next photo" hidden>&rarr;</button>
+    </div>
+  </main>
+
+  <footer>
+    <a href="mailto:ajuarez13@berkeley.edu">ajuarez13@berkeley.edu</a>
+    <a href="https://www.linkedin.com/in/ajjuarez/">LinkedIn</a>
+    <span class="motto" lang="la">Per aspera ad astra</span>
+  </footer>
+
+  <script src="carousel.js?v=2"></script>
+
+</body>
+</html>
